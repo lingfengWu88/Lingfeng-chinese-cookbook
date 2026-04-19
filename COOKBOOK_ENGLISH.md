@@ -1,4 +1,4 @@
-# 🥢 Lingfeng's Chinese Family Cookbook
+# 🥢 Chinese Cookbook Collection
 
 ## 📋 Table of Contents
 - [Hosting Rules & Planning](#hosting-rules--planning)
@@ -272,4 +272,4 @@ Cut into small pieces, cook with scallions, soy sauce, sugar
 ---
 
 *Last updated: April 19, 2026*  
-*Family recipes passed down through generations* 🥢
+*Personal collection of Chinese recipes* 🥢

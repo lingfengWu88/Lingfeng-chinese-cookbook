@@ -1,10 +1,10 @@
-# 🥢 林家菜谱 (Lingfeng Chinese Cookbook)
+# 🥢 中式菜谱 (Chinese Cookbook)
 
-**代代相传的家庭菜谱 | Family recipes passed down through generations**
+**个人收藏的中式菜谱 | Personal collection of Chinese recipes**
 
 ## 📖 关于本菜谱
 
-这是一本记录林家传统中式菜谱的烹饪指南，包含家庭聚餐规则、经典菜式、烹饪技巧和食材知识。
+这是一本个人收藏的中式菜谱烹饪指南，包含聚餐规则、经典菜式、烹饪技巧和食材知识。
 
 ## 🎯 快速导航
 
@@ -107,7 +107,7 @@
 
 ## 👨‍👩‍👧‍👦 贡献
 
-这是家庭菜谱，目前仅限家庭成员添加和修改。
+这是个人菜谱收藏，欢迎参考和使用。
 
 ## 📜 许可证
 
@@ -116,4 +116,4 @@ MIT License - 详见 [LICENSE](LICENSE) 文件。
 ---
 
 *最后更新：2026年4月19日*  
-*用心烹饪，用爱传承* 🥢
+*用心烹饪，享受美食* 🥢
